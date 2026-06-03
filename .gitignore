@@ -1,0 +1,19 @@
+# large downloaded weights / generated artifacts — reproducible via scripts/
+model/
+gguf/
+sample.jpg
+
+# full llama.cpp worktree — the changes are captured in llama-cpp/integration.patch
+llama-moonvit/
+
+# large dumps; keep only the small result logs (see !rules below)
+dumps/cpp/
+dumps/torch/
+dumps/*.bin
+dumps/*.npz
+!dumps/*.log
+!dumps/pixels_meta.json
+
+__pycache__/
+*.pyc
+result

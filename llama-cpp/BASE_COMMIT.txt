@@ -1,0 +1,1 @@
+BASE_COMMIT=f8d4abae86740bed849c1d2a664dc4f56e35ff0a (ggml-org/llama.cpp, build 8540)
